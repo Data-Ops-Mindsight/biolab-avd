@@ -1,0 +1,35 @@
+# Valores e comportamentos (formulário "PESSOAS", "ATITUDE"... e "PESSOAS | Gestor").
+# ids = ids de pergunta do Mindsight (versão colaborador e versão gestor).
+# so_lideranca: comportamento que só existe na versão da liderança (fora da média comparável).
+valores:
+  PESSOAS:
+    descricao: Cuidar, incentivar, desafiar e reconhecer nosso time
+    comportamentos:
+      - {ids: [293, 309], nome: Construir um ambiente seguro e confiável}
+      - {ids: [294, 310], nome: Reconhecer e celebrar}
+      - {ids: [295, 311], nome: Praticar a empatia}
+      - {ids: [312], nome: Desafiar para desenvolver, so_lideranca: true}
+  ATITUDE:
+    descricao: Fazer a diferença e gerar impacto real
+    comportamentos:
+      - {ids: [297], nome: Fazer acontecer e ir além}
+      - {ids: [298], nome: Agir com visão do todo}
+      - {ids: [299], nome: "Jogar junto: uma única Biolab"}
+  RESPONSABILIDADE:
+    descricao: Compromisso com transparência, ética e integridade nos resultados
+    comportamentos:
+      - {ids: [300], nome: Cumprir o combinado}
+      - {ids: [301], nome: Focar no cliente}
+      - {ids: [302], nome: "Fazer o que é certo, sempre"}
+  EVOLUÇÃO:
+    descricao: Viver a evolução é uma necessidade diária
+    comportamentos:
+      - {ids: [303], nome: Aprender continuamente}
+      - {ids: [304], nome: Melhorar e inovar}
+      - {ids: [305], nome: Ouvir para evoluir}
+  SIMPLICIDADE:
+    descricao: Focar no essencial com excelência
+    comportamentos:
+      - {ids: [306], nome: Priorizar o essencial}
+      - {ids: [307], nome: Executar com simplicidade}
+      - {ids: [308], nome: Comunicar para ser entendido}

@@ -1,0 +1,33 @@
+# Biolab – Dashboard de Performance (v0, dados fictícios)
+tenant: biolab                      # a confirmar na planilha de tokens
+base_url: "https://<host>/{tenant}/api/v1/"   # host a confirmar; a v0 não chama a API
+
+rodadas:
+  - {id: 26, nome: "Ciclo de Pessoas | 2026"}
+  - {id: 27, nome: "Força de Vendas | 2026"}
+
+modo_demo: true                     # true = usa dados_demo.py e mostra o banner de dados fictícios
+
+page_size: 200
+timeout_s: 30
+espera_atualizacao_min: 5
+
+sessao_expira_min: 60
+login_max_falhas: 5
+login_janela_min: 15
+
+escala_max: 4
+grupo_minimo: 5                     # abaixo disso a média não é exibida (hipótese a validar)
+
+niveis_cargo: [Aprendiz, Operacional, Assistentes, Profissional, Especialista, Coordenadores, Gerente, Diretor, Presidente]   # ordem a validar com o RH
+niveis_lideranca: [Coordenadores, Gerente, Diretor, Presidente]
+
+# Tratamento do campo Área (cadastro do Mindsight)
+areas_excluir: [TESTE]                  # áreas que não entram no painel
+areas_alias: {OPERCAOES: OPERACOES}     # grafias duplicadas -> grafia correta
+
+pergunta_destaque_id: 331           # "Destaque para o Futuro" (Sim = 5, Não = 1)
+tag_futurivel: futurivel
+
+ia: {ativo: true}                   # v0: contagem por palavra-chave sobre textos fictícios
+nexa: {ativo: true}                 # v0: resultado fictício
